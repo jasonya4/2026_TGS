@@ -8,11 +8,11 @@ const itineraryData = [
             { time: "09:30", title: "<a href='https://www.google.com/maps/search/?api=1&query=Taoyuan+Airport+Terminal+1' target='_blank'>抵達桃園機場 T1</a>", desc: "前往亞洲航空 (AirAsia) 櫃台報到<br><b>訂位代號: WHRSSN, M6SB3Z</b>", note: "【航班 AK1510】" },
             { time: "12:00", title: "班機起飛", desc: "搭乘 AK1510 (A320-212) 飛往福岡" },
             { time: "15:20", title: "<a href='https://www.google.com/maps/search/?api=1&query=Fukuoka+Airport' target='_blank'>抵達福岡機場 (FUK)</a>", desc: "入境日本，抵達福岡國際航廈 (I)" },
-            { time: "16:30", title: "前往<a href='https://www.google.com/maps/search/?api=1&query=Kokura+Station' target='_blank'>小倉</a>", desc: "搭乘地下鐵至博多站，轉乘新幹線前往小倉 (使用「山陽新幹線單程車票」約 ¥1,600 + 地鐵 ¥260)" },
-            { time: "17:30", title: "購買<a href='https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E9%83%BD%E3%81%8D%E3%82%93%E3%81%90+%E5%B0%8F%E5%80%89%E9%A7%85%E5%BA%97' target='_blank'>伊都 KING</a>", desc: "抵達小倉站時，先不出新幹線改札口，在站內買「甘王草莓銅鑼燒」" },
-            { time: "18:00", title: "入住<a href='https://www.google.com/maps/search/?api=1&query=Tabist+Hotel+Tetora+Kitakyushu' target='_blank'>Tabist泰托拉北九州</a>", desc: "抵達小倉站，辦理入住 (Tabist Hotel Tetora Kitakyushu) 並放置行李" },
-            { time: "19:00", title: "<a href='https://www.google.com/maps/search/?api=1&query=%E3%80%8CA%E7%B4%9A%E5%B0%8F%E5%80%89%E3%80%8D' target='_blank'>A級小倉劇場</a>", desc: "體驗充滿昭和復古感與舞台聲光張力的劇場文化" },
-            { time: "21:30", title: "<a href='https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89+%E5%B0%8F%E6%96%87%E5%AD%97%E9%80%9A%E3%82%8A+%E5%B1%8B%E5%8F%B0' target='_blank'>屋台豚骨拉麵宵夜</a>", desc: "前往小倉小文字通一帶，在屋台點碗道地的豚骨拉麵，隨後回飯店休息" }
+            { time: "16:00", title: "前往<a href='https://www.google.com/maps/search/?api=1&query=Kokura+Station' target='_blank'>小倉</a>", desc: "搭乘地下鐵至博多站，轉乘新幹線前往小倉 (使用「山陽新幹線單程車票」約 ¥1,600 + 地鐵 ¥260)" },
+            { time: "17:15", title: "購買<a href='https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E9%83%BD%E3%81%8D%E3%82%93%E3%81%90+%E5%B0%8F%E5%80%89%E9%A7%85%E5%BA%97' target='_blank'>伊都 KING</a>", desc: "抵達小倉站時，先不出新幹線改札口，在站內買「甘王草莓銅鑼燒」" },
+            { time: "17:30", title: "入住<a href='https://www.google.com/maps/search/?api=1&query=Tabist+Hotel+Tetora+Kitakyushu' target='_blank'>Tabist泰托拉北九州</a>", desc: "抵達小倉站，辦理入住 (Tabist Hotel Tetora Kitakyushu) 並放置行李" },
+            { time: "18:20", title: "<a href='https://www.google.com/maps/search/?api=1&query=%E3%80%8CA%E7%B4%9A%E5%B0%8F%E5%80%89%E3%80%8D' target='_blank'>A級小倉劇場</a>", desc: "提早 10 分鐘抵達劇場準備！(18:30 開演)", note: "【準備開演】" },
+            { time: "21:00", title: "<a href='https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89+%E5%B0%8F%E6%96%87%E5%AD%97%E9%80%9A%E3%82%8A+%E5%B1%8B%E5%8F%B0' target='_blank'>屋台豚骨拉麵宵夜</a>", desc: "看完演出後前往小倉小文字通一帶，在屋台點碗道地的豚骨拉麵" }
         ]
     },
     {
