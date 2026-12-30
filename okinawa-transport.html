@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沖繩機場⇄住宿交通查詢 2027/1/7–1/10</title>
+<style>
+  :root{--bg:#f6f8fa;--card:#fff;--ink:#1a2733;--muted:#5b6b7a;--accent:#0b6e99;--accent2:#e8f4f9;--warn:#b3541e;--line:#dde5ec}
+  @media (prefers-color-scheme:dark){:root{--bg:#10161c;--card:#1a232d;--ink:#e8eef4;--muted:#9db0c0;--accent:#4db8e0;--accent2:#16303f;--warn:#f0a35e;--line:#2b3947}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header{background:linear-gradient(135deg,#0b6e99,#0a4d6e);color:#fff;padding:22px 16px}
+  header h1{margin:0 0 6px;font-size:1.35rem}
+  header p{margin:0;opacity:.9;font-size:.92rem}
+  main{max-width:860px;margin:0 auto;padding:16px}
+  .tabs{display:flex;gap:8px;margin:4px 0 14px}
+  .tabs button{flex:1;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:1rem;cursor:pointer}
+  .tabs button.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+  .card h2{margin:0 0 4px;font-size:1.08rem}
+  .tag{display:inline-block;background:var(--accent2);color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700;margin-left:6px;vertical-align:2px}
+  .route{font-size:1.02rem;margin:8px 0}
+  .route b{color:var(--accent)}
+  .note{color:var(--muted);font-size:.9rem;margin:6px 0}
+  .warn{color:var(--warn)}
+  table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.92rem}
+  th,td{border-top:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:600;white-space:nowrap}
+  .jp{font-size:1.05rem;font-weight:700}
+  .say{background:var(--accent2);border-radius:10px;padding:10px 12px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .say span{font-size:1.02rem}
+  .say button{border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+  footer{color:var(--muted);font-size:.85rem;padding:8px 16px 32px;max-width:860px;margin:0 auto}
+  .hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>沖繩機場 ⇄ 住宿交通</h1>
+  <p>2027/1/7（四）MM922 12:25 抵達那霸 → HOTEL NOAH（宜野灣）<br>
+     2027/1/10（日）MM929 16:50 起飛，目標 14:20 前到機場</p>
+</header>
+<main>
+  <div class="tabs">
+    <button id="tab-out" class="active" onclick="show('out')">去程 1/7 機場→住宿</button>
+    <button id="tab-back" onclick="show('back')">回程 1/10 住宿→機場</button>
+  </div>
+
+  <section id="out">
+    <div class="card">
+      <h2>版本 1<span class="tag">最快</span></h2>
+      <p class="route">機場 1F <b>5 號站</b> → <b>120 番 13:15</b> → 大謝名 <b>14:14</b> → 步行 10–15 分 → 飯店約 <b>14:24–14:29</b></p>
+      <p class="note warn">飯店 15:00 才能 check-in，到太早需先寄行李或附近吃午餐。</p>
+      <table>
+        <tr><th>下車點</th><td>大謝名</td></tr>
+        <tr><th>English</th><td>Ojana</td></tr>
+        <tr><th>日本語</th><td class="jp">大謝名（おおじゃな）</td></tr>
+      </table>
+      <div class="say"><span>大謝名まで行きますか？</span><button onclick="copyText(this,'大謝名まで行きますか？')">複製</button></div>
+    </div>
+
+    <div class="card">
+      <h2>版本 2<span class="tag">路線巴士</span></h2>
+      <p class="route">機場 1F <b>5 號站</b> → <b>143 番 13:35</b> → 大謝名約 <b>14:31</b>／真志喜約 <b>14:37</b> → 步行 10–15 分 → 飯店約 <b>14:47–14:52</b></p>
+      <table>
+        <tr><th>下車點</th><td>大謝名／真志喜</td></tr>
+        <tr><th>English</th><td>Ojana / Mashiki</td></tr>
+        <tr><th>日本語</th><td class="jp">大謝名（おおじゃな）／真志喜（ましき）</td></tr>
+      </table>
+      <div class="say"><span>真志喜まで行きますか？</span><button onclick="copyText(this,'真志喜まで行きますか？')">複製</button></div>
+    </div>
+
+    <div class="card">
+      <h2>版本 3<span class="tag">舒適・推薦</span></h2>
+      <p class="route">機場 1F <b>1 號站</b> → <b>機場利木津 A 區 5 便 14:10</b> → 沖繩王子飯店 <b>14:51</b> → 步行約 5 分 → 飯店約 <b>14:56</b></p>
+      <p class="note">¥700，需事先預約。時間剛好對齊 15:00 check-in，行李好放；缺點是在機場等較久，可先吃午餐。</p>
+      <table>
+        <tr><th>下車點</th><td>沖繩王子大飯店宜野灣海景</td></tr>
+        <tr><th>English</th><td>Okinawa Prince Hotel Ocean View Ginowan</td></tr>
+        <tr><th>日本語</th><td class="jp">沖縄プリンスホテル オーシャンビューぎのわん</td></tr>
+      </table>
+      <div class="say"><span>沖縄プリンスホテル オーシャンビューぎのわんまで行きますか？</span><button onclick="copyText(this,'沖縄プリンスホテル オーシャンビューぎのわんまで行きますか？')">複製</button></div>
+    </div>
+  </section>
+
+  <section id="back" class="hidden">
+    <div class="card">
+      <h2>版本 B<span class="tag">穩健</span></h2>
+      <p class="route">住宿附近午餐 10:30–12:00 → <b>12:10</b> 離開飯店 → 大謝名 <b>143 番 12:38</b> 直達國際線 → 機場 <b>13:35</b></p>
+      <table>
+        <tr><th>下車點</th><td>那霸機場國際線航廈</td></tr>
+        <tr><th>English</th><td>Naha Airport International Passenger Terminal</td></tr>
+        <tr><th>日本語</th><td class="jp">那覇空港国際線旅客ターミナル（なはくうこう こくさいせん りょかくターミナル）</td></tr>
+      </table>
+      <div class="say"><span>那覇空港国際線旅客ターミナルまで行きますか？</span><button onclick="copyText(this,'那覇空港国際線旅客ターミナルまで行きますか？')">複製</button></div>
+    </div>
+
+    <div class="card">
+      <h2>版本 C<span class="tag">最晚出發</span></h2>
+      <p class="route">住宿附近午餐 11:00–12:30 → <b>12:45</b> 離開飯店 → 大謝名 <b>120 番 13:13</b> 直達 → 機場 <b>14:10</b></p>
+      <p class="note warn">只剩 10 分鐘緩衝，塞車就超過 14:20 目標（但仍趕得上 14:50 開櫃）。</p>
+      <table>
+        <tr><th>下車點</th><td>那霸機場國際線航廈</td></tr>
+        <tr><th>English</th><td>Naha Airport International Passenger Terminal</td></tr>
+        <tr><th>日本語</th><td class="jp">那覇空港国際線旅客ターミナル（なはくうこう こくさいせん りょかくターミナル）</td></tr>
+      </table>
+      <div class="say"><span>那覇空港国際線旅客ターミナルまで行きますか？</span><button onclick="copyText(this,'那覇空港国際線旅客ターミナルまで行きますか？')">複製</button></div>
+    </div>
+
+    <div class="card">
+      <h2>版本 D<span class="tag">國際通午餐・推薦</span></h2>
+      <p class="route"><b>10:00</b> 退房 → 大謝名 <b>23 番 10:32</b>（備用 120 番 10:52）→ 県庁北口 <b>11:03</b> → 行李放県庁前駅置物櫃 ¥1,000 → 國際通午餐 11:10–12:40＋逛街 → 県庁前駅電車 <b>13:49</b>（備用 13:59）→ 那霸機場站約 <b>14:02／14:12</b></p>
+      <table>
+        <tr><th>下車點</th><td>縣廳北口（公車）→ 縣廳前站（電車）→ 那霸機場站</td></tr>
+        <tr><th>English</th><td>Kencho-kitaguchi → Kencho-mae Station → Naha Airport Station</td></tr>
+        <tr><th>日本語</th><td class="jp">県庁北口（けんちょうきたぐち）→ 県庁前駅（けんちょうまええき）→ 那覇空港駅（なはくうこうえき）</td></tr>
+      </table>
+      <div class="say"><span>県庁北口まで行きますか？</span><button onclick="copyText(this,'県庁北口まで行きますか？')">複製</button></div>
+    </div>
+  </section>
+
+  <div class="card">
+    <h2>跟司機確認</h2>
+    <p class="note">上車時把站名代進去問；下車前按鈴，或說第二句。</p>
+    <div class="say"><span>〇〇まで行きますか？（有到〇〇嗎？）</span><button onclick="copyText(this,'まで行きますか？')">複製</button></div>
+    <div class="say"><span>〇〇で降ります（我要下〇〇站）</span><button onclick="copyText(this,'で降ります')">複製</button></div>
+    <p class="note">付款提醒：電車可刷信用卡；路線巴士建議備 OKICA 或現金（千元鈔＋零錢），不要只靠信用卡。</p>
+  </div>
+</main>
+<footer>時刻表查核於 2026-12-23／12-31，出發前請再確認當日班次。飯店：HOTEL NOAH（宜野灣市真志喜 3-31-8）。</footer>
+<script>
+function show(which){
+  document.getElementById('out').classList.toggle('hidden', which!=='out');
+  document.getElementById('back').classList.toggle('hidden', which!=='back');
+  document.getElementById('tab-out').classList.toggle('active', which==='out');
+  document.getElementById('tab-back').classList.toggle('active', which==='back');
+}
+function copyText(btn, text){
+  navigator.clipboard.writeText(text).then(function(){
+    var old = btn.textContent; btn.textContent = '已複製';
+    setTimeout(function(){ btn.textContent = old; }, 1500);
+  });
+}
+</script>
+</body>
+</html>
